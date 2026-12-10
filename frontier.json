@@ -1,0 +1,12 @@
+{
+  "slug": "frisco-audit",
+  "nodeId": "frisco-audit",
+  "title": "Frisco spending audit",
+  "shortLabel": "Frisco audit",
+  "question": "Where does Frisco's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-frisco-audit",
+  "benchmarkToolsSha": null
+}
